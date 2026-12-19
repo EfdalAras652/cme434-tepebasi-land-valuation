@@ -1,0 +1,21 @@
+# Private data: never publish raw listings, URLs or listing numbers (see README)
+data/private/
+*value_points.csv
+*value_points.gpkg
+*value_points.shp
+*value_points.dbf
+*value_points.shx
+*value_points.prj
+*value_points.cpg
+*regression_dataset.csv
+*private_appendix*
+ham_veri*
+*.xlsx
+# runtime uploads in the web app
+data/uploads/
+# python / editors
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store
