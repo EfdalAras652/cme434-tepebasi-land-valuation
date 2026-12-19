@@ -1,0 +1,4 @@
+model,best_params,R2_TL,RMSE_TL_m2,MAE_TL_m2,R2_log,RMSE_fold_mean,RMSE_fold_sd,R2_TL_fold_mean
+RandomForest,"{""n_estimators"": 300, ""max_depth"": 12, ""min_samples_leaf"": 1, ""max_features"": 0.5}",0.1965,13762.6691,3150.3049,0.7764,6889.4028,11575.62,0.2713
+LightGBM,"{""n_estimators"": 600, ""num_leaves"": 15, ""learning_rate"": 0.1}",0.1937,13786.8835,3261.9115,0.7444,6806.3441,11659.2605,0.2575
+XGBoost,"{""n_estimators"": 300, ""max_depth"": 5, ""learning_rate"": 0.03}",0.1243,14368.2316,3485.5286,0.7475,7104.2076,12140.6198,0.2583

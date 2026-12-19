@@ -1,0 +1,1 @@
+Global Moran's I (log TL/m², KNN k=8, row-standardised): I = 0.6537, E[I] = -0.0033, z = 24.764, p (999 permutations) = 0.0010
