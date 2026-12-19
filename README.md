@@ -12,7 +12,7 @@
 | Hakan Bolat | 2210213056 |
 | Furkan Mortaş | 2210213054 |
 
-**Hosted web application:** _https://…streamlit.app (to be filled after deployment)_
+**Hosted web application:** <https://tepebasi-land-valuation.streamlit.app>
 
 > ⚠️ The results are guidance only and are **not an official appraisal** by a licensed valuation expert.
 
