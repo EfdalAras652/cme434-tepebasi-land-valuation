@@ -1,0 +1,6 @@
+# Extra packages for notebooks 03-05 (Google Colab or local Jupyter)
+-r requirements.txt
+osmnx>=1.9
+esda>=2.5
+libpysal>=4.10
+shap>=0.45
