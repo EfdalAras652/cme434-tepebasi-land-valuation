@@ -1,0 +1,16 @@
+{
+  "title": "A GIS and ML-Based Land Parcel Valuation System for Decision Support (Tepebaşı, Eskişehir)",
+  "upload_type": "software",
+  "description": "CME434 Geographic Information Systems final project, Department of Computer Engineering, Karabük University. Supervisor: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab. GIS and machine-learning land value estimation (TL/m²) for Tepebaşı, Eskişehir, with Google Earth Engine and OpenStreetMap features, spatial cross-validation, a 30 m land value map and a web GIS decision support application.",
+  "creators": [
+    {"name": "Aras, Efdal Onur", "affiliation": "Karabük University"},
+    {"name": "Bolat, Hakan", "affiliation": "Karabük University"},
+    {"name": "Mortaş, Furkan", "affiliation": "Karabük University"}
+  ],
+  "contributors": [
+    {"name": "Abujayyab, Sohaib K. M.", "affiliation": "Karabük University", "type": "Supervisor"}
+  ],
+  "notes": "Supervisor: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab",
+  "keywords": ["GIS", "land valuation", "machine learning", "spatial cross-validation", "Google Earth Engine", "Eskişehir", "Tepebaşı"],
+  "license": "MIT"
+}
