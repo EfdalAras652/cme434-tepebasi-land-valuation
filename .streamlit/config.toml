@@ -1,0 +1,23 @@
+[server]
+enableStaticServing = true
+maxUploadSize = 50
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#d1431c"
+backgroundColor = "#f8f8fc"
+secondaryBackgroundColor = "#ebedf6"
+textColor = "#16204a"
+baseRadius = "10px"
+
+[theme.sidebar]
+primaryColor = "#ff8a5c"
+backgroundColor = "#16204a"
+secondaryBackgroundColor = "#28356f"
+textColor = "#f3f5fd"
+
+[browser]
+gatherUsageStats = false
