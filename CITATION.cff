@@ -13,3 +13,8 @@ authors:
     affiliation: Karabük University
 abstract: "CME434 Geographic Information Systems, Karabük University. Supervisor: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab."
 license: MIT
+version: 1.0.0
+date-released: 2026-12-20
+doi: 10.5281/zenodo.25430559
+repository-code: "https://github.com/EfdalAras652/cme434-tepebasi-land-valuation"
+url: "https://tepebasi-land-valuation.streamlit.app"

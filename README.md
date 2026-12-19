@@ -1,7 +1,6 @@
 # A GIS and ML-Based Land Parcel Valuation System for Decision Support
 
-<!-- After the first Zenodo release, replace the badge below with the one Zenodo gives you -->
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25430559.svg)](https://doi.org/10.5281/zenodo.25430559)
 
 **Course:** CME434 Geographic Information Systems, Karabük University, Department of Computer Engineering
 **Supervisor: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab**
@@ -164,4 +163,4 @@ contributors (ODbL) · geoBoundaries (CC BY 4.0).
 
 Aras, E. O., Bolat, H., Mortaş, F. (2026). *A GIS and ML-Based Land Parcel Valuation System for
 Decision Support* (CME434, Karabük University; Supervisor: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab).
-Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+Zenodo. https://doi.org/10.5281/zenodo.25430559
